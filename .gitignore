@@ -1,0 +1,11 @@
+plugin/obj/
+plugin/out/
+build.log
+assets/
+*.dll
+*.sav
+*.save
+
+commit.ps1
+loglines.ps1
+salvar_progresso.ps1
